@@ -227,10 +227,6 @@
 				>
 			</File>
 			<File
-				RelativePath="..\test\gmock-spec-builders_test.cc"
-				>
-			</File>
-			<File
 				RelativePath="..\test\gmock_test.cc"
 				>
 			</File>
