@@ -55,7 +55,7 @@ LOCAL_SRC_FILES := gmock-all.cc
 LOCAL_C_INCLUDES := $(libgmock_target_includes)
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/../include
 LOCAL_CPPFLAGS := -std=c++11
-LOCAL_C_FLAGS += $(libgmock_cflags)
+LOCAL_CFLAGS += $(libgmock_cflags)
 LOCAL_MODULE := libgmock_ndk
 
 include $(BUILD_STATIC_LIBRARY)
@@ -74,7 +74,7 @@ LOCAL_SRC_FILES := gmock_main.cc
 LOCAL_C_INCLUDES := $(libgmock_target_includes)
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/../include
 LOCAL_CPPFLAGS := -std=c++11
-LOCAL_C_FLAGS += $(libgmock_cflags)
+LOCAL_CFLAGS += $(libgmock_cflags)
 LOCAL_MODULE := libgmock_main_ndk
 
 include $(BUILD_STATIC_LIBRARY)
@@ -89,7 +89,7 @@ include $(CLEAR_VARS)
 LOCAL_CPP_EXTENSION := .cc
 LOCAL_SRC_FILES := gmock-all.cc
 LOCAL_C_INCLUDES := $(libgmock_host_includes)
-LOCAL_C_FLAGS += $(libgmock_cflags)
+LOCAL_CFLAGS += $(libgmock_cflags)
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/../include
 LOCAL_MODULE := libgmock_host
 LOCAL_MULTILIB := both
@@ -108,7 +108,7 @@ LOCAL_CPP_EXTENSION := .cc
 LOCAL_SRC_FILES := gmock_main.cc
 LOCAL_C_INCLUDES := $(libgmock_host_includes)
 LOCAL_EXPORT_C_INCLUDE_DIRS := $(LOCAL_PATH)/../include
-LOCAL_C_FLAGS += $(libgmock_cflags)
+LOCAL_CFLAGS += $(libgmock_cflags)
 LOCAL_MODULE := libgmock_main_host
 LOCAL_MULTILIB := both
 LOCAL_SANITIZE := never
